@@ -1,0 +1,19 @@
+name: Cron Job Daily
+
+on:
+  workflow_dispatch: 
+  schedule:
+    - cron: '0 8 * * *'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Message
+        run: echo "This is a cron job running daily at 8 AM"
+
+      - name: Display Date and Time
+        run: date
+
+      - name: Completion Message
+        run: echo "Cron Job Completed Successfully!"
